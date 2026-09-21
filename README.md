@@ -85,7 +85,7 @@ SensEdu was made possible thanks to these tools and libraries:
 
 * [Arduino], [Arduino IDE 2.x] and the [Arduino Mbed OS Giga Core]
 * [STM32H747 Documentation] and [STM32CubeMX]
-* [CMSIS-DSP]
+* [Arm CMSIS-DSP]
 * [XENSIV™ Digital Pressure Sensor Arduino Library] and [Sensirion SHT4x Arduino Library]
 * [KiCad]
 * [MATLAB] and [Python]
@@ -97,14 +97,19 @@ SensEdu was made possible thanks to these tools and libraries:
 
 * [**GPL-3.0 license**](https://github.com/ShiegeChan/SensEdu/blob/main/LICENSE)
 
+### Third-party components
+
+The SensEdu library bundles a subset of [Arm CMSIS-DSP] (floating-point FIR filtering) in `libraries/SensEdu/src/cmsis/`, so that filtering examples build without an extra dependency. Those files are Copyright (c) 2010-2021 Arm Limited and licensed under the [Apache License 2.0](libraries/SensEdu/src/cmsis/LICENSE.txt), which is compatible with GPL-3.0. Attribution and the list of modifications are in [NOTICE.txt](libraries/SensEdu/src/cmsis/NOTICE.txt).
+
+
 [Arduino IDE 2.x]: https://github.com/arduino/arduino-ide
 [Arduino]: https://www.arduino.cc/
 [Arduino Mbed OS Giga Core]: https://github.com/arduino/ArduinoCore-mbed
+[Arm CMSIS-DSP]: https://github.com/ARM-software/CMSIS-DSP
 [XENSIV™ Digital Pressure Sensor Arduino Library]: https://github.com/Infineon/arduino-xensiv-dps3xx
 [Sensirion SHT4x Arduino Library]: https://github.com/Sensirion/arduino-i2c-sht4x
 [STM32H747 Documentation]: https://www.st.com/en/microcontrollers-microprocessors/stm32h747-757/documentation.html
 [STM32CubeMX]: https://www.st.com/en/development-tools/stm32cubemx.html
-[CMSIS-DSP]: https://github.com/ARM-software/CMSIS-DSP
 [MATLAB]: https://www.mathworks.com/products/matlab.html
 [Python]: https://www.python.org/
 [Manim Community]: https://docs.manim.community/en/stable/index.html
