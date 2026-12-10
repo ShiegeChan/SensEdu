@@ -76,7 +76,7 @@ SensEdu was made possible thanks to these tools and libraries:
 {: .mb-1}
 * [Arduino], [Arduino IDE 2.x] and the [Arduino Mbed OS Giga Core]
 * [STM32H747 Documentation] and [STM32CubeMX]
-* [CMSIS-DSP] for on-board signal processing
+* [Arm CMSIS-DSP] for on-board signal processing
 * [XENSIV™ Digital Pressure Sensor Arduino Library] and [Sensirion SHT4x Arduino Library] for the environmental sensors
 * [KiCad] for the shield hardware
 * [MATLAB] and [Python] for the host-side scripts
@@ -97,11 +97,11 @@ Thank You to All Contributors!
 [Arduino IDE 2.x]: https://github.com/arduino/arduino-ide
 [Arduino]: https://www.arduino.cc/
 [Arduino Mbed OS Giga Core]: https://github.com/arduino/ArduinoCore-mbed
+[Arm CMSIS-DSP]: https://github.com/ARM-software/CMSIS-DSP
 [XENSIV™ Digital Pressure Sensor Arduino Library]: https://github.com/Infineon/arduino-xensiv-dps3xx
 [Sensirion SHT4x Arduino Library]: https://github.com/Sensirion/arduino-i2c-sht4x
 [STM32H747 Documentation]: https://www.st.com/en/microcontrollers-microprocessors/stm32h747-757/documentation.html
 [STM32CubeMX]: https://www.st.com/en/development-tools/stm32cubemx.html
-[CMSIS-DSP]: https://github.com/ARM-software/CMSIS-DSP
 [MATLAB]: https://www.mathworks.com/products/matlab.html
 [Python]: https://www.python.org/
 [Manim Community]: https://docs.manim.community/en/stable/index.html
